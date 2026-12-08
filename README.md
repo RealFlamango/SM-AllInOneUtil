@@ -29,7 +29,7 @@ Every key is read from your own key bindings, so nothing is tied to a specific l
 
 ## Install
 
-1. Download ![the latest release](https://github.com/RealFlamango/SM-AllInOneUtil/releases/latest), open the zip, then extract the contents to it's own folder.
+1. Download [the latest release](https://github.com/RealFlamango/SM-AllInOneUtil/releases/latest), open the zip, then extract the contents to it's own folder.
 
 2. `Install-Mod.cmd` installs the mod. It only adds what's missing, says when everything is already installed, and offers to run the loader install if the dll loader is absent.
 
