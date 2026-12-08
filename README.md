@@ -44,4 +44,5 @@ The native module bundles MinHook, see `LICENSE-MinHook.txt`.
 
 ### Credits
 GetGavD - Massive inspiration to make the paintgun part of this mod
+
 unknown81311 / Ben bingo - Inspiration for the JSON blueprint editor
