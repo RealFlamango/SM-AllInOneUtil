@@ -1,0 +1,50 @@
+[
+  {
+    "uuid": "cfda03be-4be8-4c55-9bda-ad02c35ca431",
+    "title": "Modified Paint Tool",
+    "upperCaseTitle": "MODIFIED PAINT TOOL",
+    "description": "Paint anything your heart desires! The 'create' button paints, the 'attack' button erases, middle mouse button samples a colour and the rotate keys open the menu with the vanilla palette and a more advanced HSL editor.",
+    "previewRenderable": "$GAME_DATA/AllInOneUtil/Models/PaintToolPreview.rend",
+    "previewRotation": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "script": {
+      "class": "AioPaintTool",
+      "file": "PaintTool.lua"
+    },
+    "recipeFrom": "c60b9627-fc2b-4319-97c5-05921cb976c6",
+    "icon": "PaintTool.png"
+  },
+  {
+    "uuid": "e0316917-1d3d-4292-8181-59eb6d1badbe",
+    "title": "Block Editor",
+    "upperCaseTitle": "BLOCK EDITOR",
+    "description": "Click a block, part or joint to edit its blueprint JSON, move it or resize it. The Reload key toggles fly mode, and holding the Sprint key while scrolling changes the fly speed. Pressing 'Use' swaps to the vanilla connect tool, and pressing 'Use' again without interacting with anything swaps back.",
+    "previewRenderable": "$GAME_DATA/AllInOneUtil/Models/BlockEditorPreview.rend",
+    "previewRotation": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ],
+    "script": {
+      "class": "AioBlockEditor",
+      "file": "BlockEditor.lua"
+    },
+    "recipeFrom": "8c7efc37-cd7c-4262-976e-39585f8527bf",
+    "icon": "BlockEditor.png"
+  }
+]

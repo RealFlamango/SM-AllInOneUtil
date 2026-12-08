@@ -1,0 +1,6 @@
+Native/build/
+*.obj
+*.lib
+*.exp
+*.log
+Bin/

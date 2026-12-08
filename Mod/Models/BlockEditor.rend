@@ -1,0 +1,27 @@
+{
+  "lodList": [
+    {
+      "includes": [
+        "POSITION",
+        "UV0",
+        "NORMAL",
+        "TANGENTS",
+        "BLEND_INDICES",
+        "BLEND_WEIGHTS"
+      ],
+      "maxViewDistance": 1000.0,
+      "mesh": "$GAME_DATA/Character/Char_Tools/Char_connecttool/char_connecttool.dae",
+      "subMeshList": [
+        {
+          "color": "ffffff",
+          "material": "DifAsgNor",
+          "textureList": [
+            "$GAME_DATA/AllInOneUtil/Textures/Tools/BlockEditor.tga",
+            "$GAME_DATA/Character/Char_Tools/Char_connecttool/char_connecttool_asg.tga",
+            "$GAME_DATA/Character/Char_Tools/Char_connecttool/char_connecttool_nor.tga"
+          ]
+        }
+      ]
+    }
+  ]
+}
