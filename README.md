@@ -21,11 +21,11 @@ Every key is read from your own key bindings, so nothing is tied to a specific l
 
 ## Screenshots
 
-![Paint Tool Menu 1](screenshots/painttool1.jpg)
+![Paint Tool Menu 1](Screenshots/jsoneditor.jpg)
 
-![Paint Tool Menu 2](screenshots/painttool2.jpg)
+![Paint Tool Menu 2](Screenshots/painttool2.jpg)
 
-![JSON Blueprint Editor Menu](screenshots/jsoneditor.jpg)
+![JSON Blueprint Editor Menu](Screenshots/jsoneditor.jpg)
 
 ## Install
 
