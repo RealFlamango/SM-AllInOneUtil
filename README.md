@@ -21,7 +21,7 @@ Every key is read from your own key bindings, so nothing is tied to a specific l
 
 ## Screenshots
 
-![Paint Tool Menu 1](Screenshots/jsoneditor.jpg)
+![Paint Tool Menu 1](Screenshots/painttool1.jpg)
 
 ![Paint Tool Menu 2](Screenshots/painttool2.jpg)
 
